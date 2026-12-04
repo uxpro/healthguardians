@@ -5,6 +5,6 @@ class AppConfig {
   static const String supabaseUrl = 'https://czrynqwimujjpijosqfg.supabase.co';
   static const String supabasePublishableKey = 'sb_publishable_5N7QYMzEKYInc0TZIWrtEQ_Y1SN4fiJ';
 
-  /// Table written by the event log (db/prod migration 20261125000100 in uxpro/fluffybyteswebsite).
+  /// Table written by the event log (defined in supabase/hg_events.sql of this repository).
   static const String eventsTable = 'hg_events';
 }
